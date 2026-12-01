@@ -1,6 +1,6 @@
 # A·B 등급 전략 모음
 
-자동 탐색기가 갱신합니다 (마지막 갱신: 2026-11-30 13:59 UTC). 백테스트 기간: 학습 ~2024-01-01 / 검증 ~2025-07-01 / 홀드아웃(최근) 2025-07-01~. 모든 수치는 레버리지 1x, 비용 반영 기준.
+자동 탐색기가 갱신합니다 (마지막 갱신: 2026-12-01 07:43 UTC). 백테스트 기간: 학습 ~2024-01-01 / 검증 ~2025-07-01 / 홀드아웃(최근) 2025-07-01~. 모든 수치는 레버리지 1x, 비용 반영 기준.
 
 - **A등급**: 엄격한 과최적화 검정(Deflated Sharpe Ratio)까지 통과
 - **B등급**: 학습·검증·홀드아웃 샤프 모두 ≥ 1.5, 최대낙폭 ≤ 25%, 거래 ≥ 300회, 비용 2배 샤프 ≥ 1.0, 파라미터 근방 88% 이상 수익 (DSR 검정 없음)
@@ -96,6 +96,7 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
 | C | C605 | MACD | DOGEUSDT | 4h | 1.89 | 1.84 | 2.36 | +74.3% | 36% | [보기](research/candidates/C0605_macd_DOGEUSDT_4h.md) |
 | B | C522 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | ALL | 4h | 1.73 | 1.76 | 2.12 | +11.5% | 8% | [보기](research/candidates/C0522_squeeze_ALL_4h.md) |
 | C | C701 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | ZECUSDT | 1h | 1.04 | 1.83 | 1.75 | +59.6% | 30% | [보기](research/candidates/C0701_squeeze_ZECUSDT_1h.md) |
+| C | C732 | ADX/DMI 추세 | ETHUSDT | 15m | 1.12 | 1.73 | 1.88 | +12.0% | 21% | [보기](research/candidates/C0732_adx_dmi_ETHUSDT_15m.md) |
 | B | C584 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | XRPUSDT | 30m | 1.56 | 1.77 | 1.72 | +24.5% | 15% | [보기](research/candidates/C0584_squeeze_XRPUSDT_30m.md) |
 | C | C700 | 하이킨아시 연속봉 | XRPUSDT | 4h | 1.42 | 1.67 | 1.69 | +63.7% | 32% | [보기](research/candidates/C0700_heikin_XRPUSDT_4h.md) |
 | C | C645 | 롱/숏 비율 포지셔닝 | SOLUSDT | 30m | 1.28 | 1.65 | 1.76 | +40.4% | 28% | [보기](research/candidates/C0645_positioning_SOLUSDT_30m.md) |
@@ -108,7 +109,6 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
 | C | C660 | 스토캐스틱 역추세 | DOGEUSDT | 30m | 1.61 | 2.06 | 1.57 | +53.3% | 33% | [보기](research/candidates/C0660_stoch_DOGEUSDT_30m.md) |
 | C | C704 | 일목균형표 | XRPUSDT | 4h | 1.18 | 1.57 | 1.89 | +37.7% | 26% | [보기](research/candidates/C0704_ichimoku_XRPUSDT_4h.md) |
 | C | C721 | 파라볼릭 SAR | XRPUSDT | 4h | 1.58 | 1.87 | 1.55 | +40.4% | 25% | [보기](research/candidates/C0721_psar_XRPUSDT_4h.md) |
-| C | C718 | 일목균형표 | DOGEUSDT | 15m | 1.14 | 1.55 | 1.75 | +65.4% | 55% | [보기](research/candidates/C0718_ichimoku_DOGEUSDT_15m.md) |
 | B | C545 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | SOLUSDT | 30m | 2.35 | 1.54 | 1.60 | +37.1% | 15% | [보기](research/candidates/C0545_squeeze_SOLUSDT_30m.md) |
 
 ## 전략별 상세
