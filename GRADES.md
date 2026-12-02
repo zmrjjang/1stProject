@@ -1,6 +1,6 @@
 # A·B 등급 전략 모음
 
-자동 탐색기가 갱신합니다 (마지막 갱신: 2026-12-01 07:43 UTC). 백테스트 기간: 학습 ~2024-01-01 / 검증 ~2025-07-01 / 홀드아웃(최근) 2025-07-01~. 모든 수치는 레버리지 1x, 비용 반영 기준.
+자동 탐색기가 갱신합니다 (마지막 갱신: 2026-12-02 04:39 UTC). 백테스트 기간: 학습 ~2024-01-01 / 검증 ~2025-07-01 / 홀드아웃(최근) 2025-07-01~. 모든 수치는 레버리지 1x, 비용 반영 기준.
 
 - **A등급**: 엄격한 과최적화 검정(Deflated Sharpe Ratio)까지 통과
 - **B등급**: 학습·검증·홀드아웃 샤프 모두 ≥ 1.5, 최대낙폭 ≤ 25%, 거래 ≥ 300회, 비용 2배 샤프 ≥ 1.0, 파라미터 근방 88% 이상 수익 (DSR 검정 없음)
@@ -21,6 +21,7 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
 
 | 시각 (UTC) | 번호 | 변경 | 현재 내용 |
 |---|---|---|---|
+| 2026-12-02 04:39 | C704 | 교체 (C→B) | 일목균형표 XRPUSDT 4h · 검증 1.85 / 최근 1.80 · 연 +44.8% · MDD 22% |
 | 2026-11-25 22:28 | C441 | 교체 | 변동성 수축 후 돌파 (볼린저 스퀴즈) ETHUSDT 1h · 검증 1.83 / 최근 1.84 · 연 +49.8% · MDD 13% |
 | 2026-11-22 23:00 | C724 | B 편입 | 하락추세 반등 매도 (상승추세 눌림 매수) ALL 4h · 검증 1.85 / 최근 1.84 · 연 +30.1% · MDD 11% |
 | 2026-11-15 20:38 | C659 | 교체 | OBV 거래량 모멘텀 XRPUSDT 15m · 검증 2.92 / 최근 2.31 · 연 +39.8% · MDD 15% |
@@ -35,7 +36,6 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
 | 2026-10-31 10:44 | C529 | 교체 | 페어 트레이딩 (공적분 스프레드 평균회귀) DOGEUSDT/BTCUSDT 1h · 검증 1.75 / 최근 1.82 · 연 +42.4% · MDD 16% |
 | 2026-10-31 06:24 | C567 | 교체 | 하락추세 반등 매도 (상승추세 눌림 매수) ALL 1h · 검증 2.34 / 최근 2.63 · 연 +23.2% · MDD 11% |
 | 2026-10-29 14:50 | C600 | 교체 (C→B) | 하이킨아시 연속봉 ALL 1d · 검증 1.90 / 최근 2.37 · 연 +50.0% · MDD 18% |
-| 2026-10-29 07:35 | C567 | 교체 | 하락추세 반등 매도 (상승추세 눌림 매수) ALL 1h · 검증 2.03 / 최근 2.20 · 연 +11.8% · MDD 8% |
 
 ## 요약
 
@@ -77,6 +77,7 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
 | B | [C670](#c670) | 켈트너 채널 | XRPUSDT | 5m | 롱만 | 2.54 | 1.88 | 1.66 | 65 | +53.0% | 12% | 0.5x |
 | B | [C673](#c673) | 과열 소진 역추세 (블로오프) | ALL | 5m | 롱만 | 1.57 | 1.64 | 1.82 | 221 | +9.9% | 10% | 0.5x |
 | B | [C680](#c680) | 하방 변동성 확대 (레버리지 효과) | ETHUSDT | 30m | 롱/숏 양방향 | 1.95 | 1.74 | 1.66 | 70 | +80.7% | 24% | 1x |
+| B | [C704](#c704) | 일목균형표 | XRPUSDT | 4h | 숏만 | 1.63 | 1.85 | 1.80 | 85 | +44.8% | 22% | 1.5x |
 | B | [C706](#c706) | 거래량 급증 돌파 | ETHUSDT | 5m | 롱만 | 1.98 | 1.51 | 1.60 | 89 | +49.8% | 17% | 1.5x |
 | B | [C724](#c724) | 하락추세 반등 매도 (상승추세 눌림 매수) | ALL | 4h | 롱/숏 양방향 | 2.29 | 1.85 | 1.84 | 166 | +30.1% | 11% | 1x |
 
@@ -94,6 +95,7 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
 | C | C583 | 선형회귀 추세 유의성 | SOLUSDT | 30m | 1.11 | 1.94 | 2.10 | +52.5% | 26% | [보기](research/candidates/C0583_linreg_SOLUSDT_30m.md) |
 | C | C588 | 하이킨아시 연속봉 | DOGEUSDT | 4h | 1.14 | 1.89 | 1.94 | +58.4% | 33% | [보기](research/candidates/C0588_heikin_DOGEUSDT_4h.md) |
 | C | C605 | MACD | DOGEUSDT | 4h | 1.89 | 1.84 | 2.36 | +74.3% | 36% | [보기](research/candidates/C0605_macd_DOGEUSDT_4h.md) |
+| B | C704 | 일목균형표 | XRPUSDT | 4h | 1.63 | 1.85 | 1.80 | +44.8% | 22% | [보기](research/candidates/C0704_ichimoku_XRPUSDT_4h.md) |
 | B | C522 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | ALL | 4h | 1.73 | 1.76 | 2.12 | +11.5% | 8% | [보기](research/candidates/C0522_squeeze_ALL_4h.md) |
 | C | C701 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | ZECUSDT | 1h | 1.04 | 1.83 | 1.75 | +59.6% | 30% | [보기](research/candidates/C0701_squeeze_ZECUSDT_1h.md) |
 | C | C732 | ADX/DMI 추세 | ETHUSDT | 15m | 1.12 | 1.73 | 1.88 | +12.0% | 21% | [보기](research/candidates/C0732_adx_dmi_ETHUSDT_15m.md) |
@@ -107,7 +109,6 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
 | C | C715 | 슈퍼트렌드 | XRPUSDT | 1h | 1.41 | 1.58 | 2.18 | +44.3% | 20% | [보기](research/candidates/C0715_supertrend_XRPUSDT_1h.md) |
 | C | C720 | 일목균형표 | ETHUSDT | 30m | 1.01 | 1.64 | 1.57 | +24.7% | 20% | [보기](research/candidates/C0720_ichimoku_ETHUSDT_30m.md) |
 | C | C660 | 스토캐스틱 역추세 | DOGEUSDT | 30m | 1.61 | 2.06 | 1.57 | +53.3% | 33% | [보기](research/candidates/C0660_stoch_DOGEUSDT_30m.md) |
-| C | C704 | 일목균형표 | XRPUSDT | 4h | 1.18 | 1.57 | 1.89 | +37.7% | 26% | [보기](research/candidates/C0704_ichimoku_XRPUSDT_4h.md) |
 | C | C721 | 파라볼릭 SAR | XRPUSDT | 4h | 1.58 | 1.87 | 1.55 | +40.4% | 25% | [보기](research/candidates/C0721_psar_XRPUSDT_4h.md) |
 | B | C545 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | SOLUSDT | 30m | 2.35 | 1.54 | 1.60 | +37.1% | 15% | [보기](research/candidates/C0545_squeeze_SOLUSDT_30m.md) |
 
@@ -1698,6 +1699,50 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
     "max_hold": 0
   },
   "universe": "ETHUSDT"
+}
+```
+</details>
+
+<a id="c704"></a>
+### B등급 C704 — 일목균형표 (XRPUSDT, 4시간봉)
+
+- **규칙**: 일목균형표 (전환/기준/선행 = 4/13/26) 전환선 > 기준선 + 종가 > 기준선이면 롱, 반대면 숏, 전환/기준선 교차 시 청산. 저변동성에서만: ATR% z-score(84) < -0.14. [숏만, 손절 ATR(14)×8.00, 익절 ATR(14)×1.00]
+- **체결**: 봉 마감에 신호 확인 → 다음 봉 시가에 시장가. 손절/익절은 진입가 기준 ATR(14) 배수로 미리 걸어둠
+- **권장 레버리지**: 1.5x
+- **모의매매**: `python run_strategy.py paper --pick C704 --loop`
+
+| 구간 | 샤프 | 연수익 | 최대낙폭 | 거래수 |
+|---|---|---|---|---|
+| 학습 | 1.63 | +48.2% | 20.9% | 322 |
+| 검증 | 1.85 | +37.3% | 12.6% | 115 |
+| 홀드아웃(최근) | 1.80 | +43.2% | 21.6% | 134 |
+| 전체 | 1.68 | +44.8% | 21.6% | 571 |
+
+- **연도별 수익률**: 2020 +32.7% · 2021 +119.2% · 2022 +10.3% · 2023 +49.9% · 2024 +32.8% · 2025 +80.2% · 2026 +5.3%
+- **강건성**: 비용 2배 샤프 1.21 · 파라미터 근방 수익 비율 100% · 근거: Hosoda (1969); Deng, Sakurai & Shimada (2020) 'Ichimoku Kinko Hyo', IEEE Access
+- **상세 보고서**: [C0704_ichimoku_XRPUSDT_4h.md](research/candidates/C0704_ichimoku_XRPUSDT_4h.md)
+
+<details><summary>파라미터 (JSON)</summary>
+
+```json
+{
+  "family": "ichimoku",
+  "tf": "4h",
+  "p": {
+    "scale": 0.5,
+    "mode": "tk",
+    "filter": "vol_lo",
+    "f_n": 84,
+    "f_th": 0.4537,
+    "htf": 1
+  },
+  "mod": {
+    "direction": "short",
+    "sl_k": 8.0,
+    "tp_k": 1.0,
+    "max_hold": 0
+  },
+  "universe": "XRPUSDT"
 }
 ```
 </details>
