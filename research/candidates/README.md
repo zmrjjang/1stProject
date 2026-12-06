@@ -51,7 +51,7 @@
 | C513 | C | 아룬 추세 | DOGEUSDT | 15m | 2.09 | 2.06 | 70 | +88.4% | 53% | 0.5x | [보기](C0513_aroon_DOGEUSDT_15m.md) |
 | C517 | C | 횡단면 모멘텀/리버설 (10개 코인 순위) | ALL | 4h | 2.51 | 3.14 | 153 | +121.2% | 57% | 0.5x | [보기](C0517_xsmom_ALL_4h.md) |
 | C538 | C | 이동평균 교차 추세추종 | DOGEUSDT | 1h | 2.44 | 2.39 | 68 | +53.0% | 31% | 1x | [보기](C0538_ma_cross_DOGEUSDT_1h.md) |
-| C559 | C | 거래량 급증 돌파 | ALL | 30m | 2.34 | 2.32 | 348 | +25.9% | 15% | 1.5x | [보기](C0559_vol_breakout_ALL_30m.md) |
+| C559 | C | 거래량 급증 돌파 | ALL | 30m | 2.57 | 2.56 | 161 | +17.8% | 7% | 1.5x | [보기](C0559_vol_breakout_ALL_30m.md) |
 | C560 | C | 선형회귀 추세 유의성 | DOGEUSDT | 15m | 2.19 | 2.03 | 174 | +123.3% | 43% | 0.5x | [보기](C0560_linreg_DOGEUSDT_15m.md) |
 | C561 | C | 선형회귀 추세 유의성 | XRPUSDT | 30m | 2.35 | 2.04 | 185 | +65.4% | 51% | 0.5x | [보기](C0561_linreg_XRPUSDT_30m.md) |
 | C562 | C | 변동성 수축 후 돌파 (볼린저 스퀴즈) | ALL | 1h | 2.33 | 2.29 | 190 | +21.7% | 15% | 2x | [보기](C0562_squeeze_ALL_1h.md) |
@@ -77,7 +77,6 @@
 | C639 | C | RSI 과매도/과매수 역추세 | ZECUSDT | 15m | 2.03 | 2.50 | 70 | +20.1% | 16% | 1x | [보기](C0639_rsi_mr_ZECUSDT_15m.md) |
 | C645 | C | 롱/숏 비율 포지셔닝 | SOLUSDT | 30m | 1.65 | 1.76 | 79 | +40.4% | 28% | 1.5x | [보기](C0645_positioning_SOLUSDT_30m.md) |
 | C651 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | XRPUSDT/BNBUSDT | 15m | 2.06 | 1.66 | 108 | +24.4% | 16% | 2.5x | [보기](C0651_pairs_XRPUSDT-BNBUSDT_15m.md) |
-| C655 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | BNBUSDT/ETHUSDT | 15m | 1.64 | 1.90 | 115 | +23.2% | 24% | 2x | [보기](C0655_pairs_BNBUSDT-ETHUSDT_15m.md) |
 | C660 | C | 스토캐스틱 역추세 | DOGEUSDT | 30m | 2.06 | 1.57 | 132 | +53.3% | 33% | 1x | [보기](C0660_stoch_DOGEUSDT_30m.md) |
 | C667 | C | OBV 거래량 모멘텀 | ETHUSDT | 5m | 1.72 | 1.66 | 67 | +46.2% | 21% | 1x | [보기](C0667_obv_ETHUSDT_5m.md) |
 | C678 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | DOGEUSDT/ETHUSDT | 15m | 2.30 | 2.12 | 98 | +48.4% | 24% | 1x | [보기](C0678_pairs_DOGEUSDT-ETHUSDT_15m.md) |
@@ -109,3 +108,4 @@
 | C732 | C | ADX/DMI 추세 | ETHUSDT | 15m | 1.73 | 1.88 | 66 | +12.0% | 21% | 4x | [보기](C0732_adx_dmi_ETHUSDT_15m.md) |
 | C736 | C | 변동성 수축 후 돌파 (볼린저 스퀴즈) | ZECUSDT | 1h | 1.79 | 2.08 | 54 | +70.7% | 31% | 1x | [보기](C0736_squeeze_ZECUSDT_1h.md) |
 | C737 | C | 일목균형표 | DOGEUSDT | 4h | 1.40 | 1.53 | 69 | +34.6% | 17% | 1.5x | [보기](C0737_ichimoku_DOGEUSDT_4h.md) |
+| C738 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | BNBUSDT/ZECUSDT | 30m | 1.95 | 1.98 | 31 | +12.7% | 6% | 4.5x | [보기](C0738_pairs_BNBUSDT-ZECUSDT_30m.md) |
