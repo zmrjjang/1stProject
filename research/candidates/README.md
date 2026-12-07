@@ -98,7 +98,6 @@
 | C720 | C | 일목균형표 | ETHUSDT | 30m | 1.64 | 1.57 | 86 | +24.7% | 20% | 2x | [보기](C0720_ichimoku_ETHUSDT_30m.md) |
 | C721 | C | 파라볼릭 SAR | XRPUSDT | 4h | 1.87 | 1.55 | 87 | +40.4% | 25% | 1.5x | [보기](C0721_psar_XRPUSDT_4h.md) |
 | C722 | C | 캔들 패턴 | ALL | 4h | 1.66 | 1.89 | 231 | +19.1% | 17% | 1x | [보기](C0722_candle_ALL_4h.md) |
-| C723 | C | 변동성 수축 후 돌파 (볼린저 스퀴즈) | DOGEUSDT | 4h | 1.75 | 1.64 | 71 | +70.1% | 39% | 0.5x | [보기](C0723_squeeze_DOGEUSDT_4h.md) |
 | C725 | C | 롱/숏 비율 포지셔닝 | BTCUSDT | 1h | 1.66 | 2.01 | 129 | +64.0% | 46% | 1x | [보기](C0725_positioning_BTCUSDT_1h.md) |
 | C726 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | TRXUSDT/LINKUSDT | 30m | 1.74 | 2.00 | 67 | +16.6% | 19% | 2.5x | [보기](C0726_pairs_TRXUSDT-LINKUSDT_30m.md) |
 | C727 | C | Ornstein-Uhlenbeck 평균회귀 (z-score) | ZECUSDT | 15m | 1.75 | 2.33 | 121 | +37.0% | 22% | 1.5x | [보기](C0727_zscore_mr_ZECUSDT_15m.md) |
@@ -107,5 +106,6 @@
 | C731 | C | Ornstein-Uhlenbeck 평균회귀 (z-score) | XRPUSDT | 15m | 1.88 | 1.85 | 53 | +20.0% | 21% | 1x | [보기](C0731_zscore_mr_XRPUSDT_15m.md) |
 | C732 | C | ADX/DMI 추세 | ETHUSDT | 15m | 1.73 | 1.88 | 66 | +12.0% | 21% | 4x | [보기](C0732_adx_dmi_ETHUSDT_15m.md) |
 | C736 | C | 변동성 수축 후 돌파 (볼린저 스퀴즈) | ZECUSDT | 1h | 1.79 | 2.08 | 54 | +70.7% | 31% | 1x | [보기](C0736_squeeze_ZECUSDT_1h.md) |
-| C737 | C | 일목균형표 | DOGEUSDT | 4h | 1.40 | 1.53 | 69 | +34.6% | 17% | 1.5x | [보기](C0737_ichimoku_DOGEUSDT_4h.md) |
 | C738 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | BNBUSDT/ZECUSDT | 30m | 1.95 | 1.98 | 31 | +12.7% | 6% | 4.5x | [보기](C0738_pairs_BNBUSDT-ZECUSDT_30m.md) |
+| C739 | C | 테이커 주문흐름 불균형 | XRPUSDT | 4h | 1.52 | 1.78 | 85 | +31.6% | 27% | 1.5x | [보기](C0739_flow_XRPUSDT_4h.md) |
+| C740 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | XRPUSDT/ETHUSDT | 15m | 1.83 | 2.13 | 80 | +26.9% | 20% | 2x | [보기](C0740_pairs_XRPUSDT-ETHUSDT_15m.md) |
