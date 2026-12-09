@@ -82,7 +82,6 @@
 | C678 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | DOGEUSDT/ETHUSDT | 15m | 2.30 | 2.12 | 98 | +48.4% | 24% | 1x | [보기](C0678_pairs_DOGEUSDT-ETHUSDT_15m.md) |
 | C679 | C | 돈치안 채널 돌파 (터틀) | XRPUSDT | 30m | 2.06 | 2.03 | 58 | +46.3% | 30% | 1x | [보기](C0679_donchian_XRPUSDT_30m.md) |
 | C684 | C | 롤링 VWAP 이격 | DOGEUSDT | 4h | 2.01 | 2.32 | 76 | +60.2% | 48% | 1x | [보기](C0684_vwap_dev_DOGEUSDT_4h.md) |
-| C686 | C | OBV 거래량 모멘텀 | DOGEUSDT | 1h | 1.70 | 1.65 | 64 | +59.4% | 43% | 0.5x | [보기](C0686_obv_DOGEUSDT_1h.md) |
 | C687 | C | 하이킨아시 연속봉 | ALL | 4h | 1.72 | 2.10 | 215 | +16.5% | 15% | 1x | [보기](C0687_heikin_ALL_4h.md) |
 | C688 | C | 아룬 추세 | XRPUSDT | 1h | 1.65 | 1.79 | 180 | +54.2% | 39% | 1x | [보기](C0688_aroon_XRPUSDT_1h.md) |
 | C689 | C | 하방 변동성 확대 (레버리지 효과) | ETHUSDT | 1h | 1.61 | 1.64 | 72 | +25.1% | 23% | 2x | [보기](C0689_vol_down_ETHUSDT_1h.md) |
@@ -109,3 +108,4 @@
 | C738 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | BNBUSDT/ZECUSDT | 30m | 1.95 | 1.98 | 31 | +12.7% | 6% | 4.5x | [보기](C0738_pairs_BNBUSDT-ZECUSDT_30m.md) |
 | C739 | C | 테이커 주문흐름 불균형 | XRPUSDT | 4h | 1.52 | 1.78 | 85 | +31.6% | 27% | 1.5x | [보기](C0739_flow_XRPUSDT_4h.md) |
 | C740 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | XRPUSDT/ETHUSDT | 15m | 1.83 | 2.13 | 80 | +26.9% | 20% | 2x | [보기](C0740_pairs_XRPUSDT-ETHUSDT_15m.md) |
+| C741 | C | 선형회귀 추세 유의성 | DOGEUSDT | 1h | 1.70 | 1.86 | 118 | +64.3% | 51% | 0.5x | [보기](C0741_linreg_DOGEUSDT_1h.md) |
