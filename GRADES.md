@@ -1,6 +1,6 @@
 # A·B 등급 전략 모음
 
-자동 탐색기가 갱신합니다 (마지막 갱신: 2026-12-10 08:39 UTC). 백테스트 기간: 학습 ~2024-01-01 / 검증 ~2025-07-01 / 홀드아웃(최근) 2025-07-01~. 모든 수치는 레버리지 1x, 비용 반영 기준.
+자동 탐색기가 갱신합니다 (마지막 갱신: 2026-12-11 00:32 UTC). 백테스트 기간: 학습 ~2024-01-01 / 검증 ~2025-07-01 / 홀드아웃(최근) 2025-07-01~. 모든 수치는 레버리지 1x, 비용 반영 기준.
 
 - **A등급**: 엄격한 과최적화 검정(Deflated Sharpe Ratio)까지 통과
 - **B등급**: 학습·검증·홀드아웃 샤프 모두 ≥ 1.5, 최대낙폭 ≤ 25%, 거래 ≥ 300회, 비용 2배 샤프 ≥ 1.0, 파라미터 근방 88% 이상 수익 (DSR 검정 없음)
@@ -21,6 +21,7 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
 
 | 시각 (UTC) | 번호 | 변경 | 현재 내용 |
 |---|---|---|---|
+| 2026-12-11 00:32 | C732 | 교체 (C→B) | ADX/DMI 추세 ETHUSDT 15m · 검증 2.28 / 최근 2.77 · 연 +16.6% · MDD 9% |
 | 2026-12-08 06:30 | C572 | 교체 | 이동평균 교차 추세추종 ALL 4h · 검증 1.69 / 최근 1.75 · 연 +22.2% · MDD 12% |
 | 2026-12-03 09:25 | C706 | 교체 | 거래량 급증 돌파 ETHUSDT 30m · 검증 1.69 / 최근 1.70 · 연 +54.0% · MDD 23% |
 | 2026-12-02 04:39 | C704 | 교체 (C→B) | 일목균형표 XRPUSDT 4h · 검증 1.85 / 최근 1.80 · 연 +44.8% · MDD 22% |
@@ -35,7 +36,6 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
 | 2026-11-01 01:48 | C673 | B 편입 | 과열 소진 역추세 (블로오프) ALL 5m · 검증 1.64 / 최근 1.82 · 연 +9.9% · MDD 10% |
 | 2026-10-31 15:57 | C564 | 교체 | 켈트너 채널 ALL 15m · 검증 2.45 / 최근 2.10 · 연 +6.5% · MDD 4% |
 | 2026-10-31 14:25 | C659 | 교체 (C→B) | OBV 거래량 모멘텀 XRPUSDT 15m · 검증 2.01 / 최근 2.01 · 연 +49.5% · MDD 19% |
-| 2026-10-31 10:44 | C529 | 교체 | 페어 트레이딩 (공적분 스프레드 평균회귀) DOGEUSDT/BTCUSDT 1h · 검증 1.75 / 최근 1.82 · 연 +42.4% · MDD 16% |
 
 ## 요약
 
@@ -80,6 +80,7 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
 | B | [C704](#c704) | 일목균형표 | XRPUSDT | 4h | 숏만 | 1.63 | 1.85 | 1.80 | 85 | +44.8% | 22% | 1.5x |
 | B | [C706](#c706) | 거래량 급증 돌파 | ETHUSDT | 30m | 롱만 | 1.60 | 1.69 | 1.70 | 84 | +54.0% | 23% | 1x |
 | B | [C724](#c724) | 하락추세 반등 매도 (상승추세 눌림 매수) | ALL | 4h | 롱/숏 양방향 | 2.29 | 1.85 | 1.84 | 166 | +30.1% | 11% | 1x |
+| B | [C732](#c732) | ADX/DMI 추세 | ETHUSDT | 15m | 숏만 | 1.58 | 2.28 | 2.77 | 51 | +16.6% | 9% | 3.5x |
 
 ## 숏 전용 전략
 
@@ -88,6 +89,7 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
 | 등급 | 번호 | 전략 | 대상 | 봉 | 학습 샤프 | 검증 샤프 | 최근 샤프 | 연수익 | 최대낙폭 | 상세 |
 |---|---|---|---|---|---|---|---|---|---|---|
 | C | C538 | 이동평균 교차 추세추종 | DOGEUSDT | 1h | 1.15 | 2.44 | 2.39 | +53.0% | 31% | [보기](research/candidates/C0538_ma_cross_DOGEUSDT_1h.md) |
+| B | C732 | ADX/DMI 추세 | ETHUSDT | 15m | 1.58 | 2.28 | 2.77 | +16.6% | 9% | [보기](research/candidates/C0732_adx_dmi_ETHUSDT_15m.md) |
 | C | C456 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | DOGEUSDT | 4h | 1.48 | 2.19 | 2.05 | +60.8% | 25% | [보기](research/candidates/C0456_squeeze_DOGEUSDT_4h.md) |
 | C | C561 | 선형회귀 추세 유의성 | XRPUSDT | 30m | 1.11 | 2.35 | 2.04 | +65.4% | 51% | [보기](research/candidates/C0561_linreg_XRPUSDT_30m.md) |
 | C | C560 | 선형회귀 추세 유의성 | DOGEUSDT | 15m | 1.70 | 2.19 | 2.03 | +123.3% | 43% | [보기](research/candidates/C0560_linreg_DOGEUSDT_15m.md) |
@@ -98,7 +100,6 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
 | B | C704 | 일목균형표 | XRPUSDT | 4h | 1.63 | 1.85 | 1.80 | +44.8% | 22% | [보기](research/candidates/C0704_ichimoku_XRPUSDT_4h.md) |
 | B | C522 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | ALL | 4h | 1.73 | 1.76 | 2.12 | +11.5% | 8% | [보기](research/candidates/C0522_squeeze_ALL_4h.md) |
 | C | C701 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | ZECUSDT | 1h | 1.04 | 1.83 | 1.75 | +59.6% | 30% | [보기](research/candidates/C0701_squeeze_ZECUSDT_1h.md) |
-| C | C732 | ADX/DMI 추세 | ETHUSDT | 15m | 1.12 | 1.73 | 1.88 | +12.0% | 21% | [보기](research/candidates/C0732_adx_dmi_ETHUSDT_15m.md) |
 | B | C584 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | XRPUSDT | 30m | 1.56 | 1.77 | 1.72 | +24.5% | 15% | [보기](research/candidates/C0584_squeeze_XRPUSDT_30m.md) |
 | C | C700 | 하이킨아시 연속봉 | XRPUSDT | 4h | 1.42 | 1.67 | 1.69 | +63.7% | 32% | [보기](research/candidates/C0700_heikin_XRPUSDT_4h.md) |
 | C | C645 | 롱/숏 비율 포지셔닝 | SOLUSDT | 30m | 1.28 | 1.65 | 1.76 | +40.4% | 28% | [보기](research/candidates/C0645_positioning_SOLUSDT_30m.md) |
@@ -1838,6 +1839,50 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
     "max_hold": 42
   },
   "universe": "ALL"
+}
+```
+</details>
+
+<a id="c732"></a>
+### B등급 C732 — ADX/DMI 추세 (ETHUSDT, 15분봉)
+
+- **규칙**: ADX(37) > 29.9 이고 +DI > -DI면 롱, -DI > +DI면 숏. DI가 교차하면 청산. 상위봉 필터: 1단계 위 봉의 종가가 EMA(83) 위일 때만 롱, 아래일 때만 숏. [숏만, 손절 ATR(14)×8.00, 익절 ATR(14)×1.00]
+- **체결**: 봉 마감에 신호 확인 → 다음 봉 시가에 시장가. 손절/익절은 진입가 기준 ATR(14) 배수로 미리 걸어둠
+- **권장 레버리지**: 3.5x
+- **모의매매**: `python run_strategy.py paper --pick C732 --loop`
+
+| 구간 | 샤프 | 연수익 | 최대낙폭 | 거래수 |
+|---|---|---|---|---|
+| 학습 | 1.58 | +16.1% | 8.7% | 213 |
+| 검증 | 2.28 | +20.4% | 3.3% | 71 |
+| 홀드아웃(최근) | 2.77 | +13.9% | 2.8% | 58 |
+| 전체 | 1.81 | +16.6% | 8.7% | 342 |
+
+- **연도별 수익률**: 2020 +28.2% · 2021 +32.2% · 2022 +12.1% · 2023 -4.2% · 2024 +16.6% · 2025 +24.5% · 2026 +7.1%
+- **강건성**: 비용 2배 샤프 1.00 · 파라미터 근방 수익 비율 100% · 근거: Wilder (1978) 'New Concepts in Technical Trading Systems'
+- **상세 보고서**: [C0732_adx_dmi_ETHUSDT_15m.md](research/candidates/C0732_adx_dmi_ETHUSDT_15m.md)
+
+<details><summary>파라미터 (JSON)</summary>
+
+```json
+{
+  "family": "adx_dmi",
+  "tf": "15m",
+  "p": {
+    "n": 37,
+    "th": 29.8787,
+    "filter": "htf",
+    "f_n": 83,
+    "f_th": 1.0,
+    "htf": 1
+  },
+  "mod": {
+    "direction": "short",
+    "sl_k": 8.0,
+    "tp_k": 1.0,
+    "max_hold": 0
+  },
+  "universe": "ETHUSDT"
 }
 ```
 </details>

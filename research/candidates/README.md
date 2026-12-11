@@ -39,6 +39,7 @@
 | C704 | B | 일목균형표 | XRPUSDT | 4h | 1.85 | 1.80 | 85 | +44.8% | 22% | 1.5x | [보기](C0704_ichimoku_XRPUSDT_4h.md) |
 | C706 | B | 거래량 급증 돌파 | ETHUSDT | 30m | 1.69 | 1.70 | 84 | +54.0% | 23% | 1x | [보기](C0706_vol_breakout_ETHUSDT_30m.md) |
 | C724 | B | 하락추세 반등 매도 (상승추세 눌림 매수) | ALL | 4h | 1.85 | 1.84 | 166 | +30.1% | 11% | 1x | [보기](C0724_rally_fade_ALL_4h.md) |
+| C732 | B | ADX/DMI 추세 | ETHUSDT | 15m | 2.28 | 2.77 | 51 | +16.6% | 9% | 3.5x | [보기](C0732_adx_dmi_ETHUSDT_15m.md) |
 | C27 | C | 테이커 주문흐름 불균형 | ALL | 4h | 1.99 | 1.96 | 365 | +30.1% | 34% | 0.5x | [보기](C0027_flow_ALL_4h.md) |
 | C28 | C | OBV 거래량 모멘텀 | ALL | 4h | 2.28 | 2.85 | 248 | +16.2% | 23% | 1.5x | [보기](C0028_obv_ALL_4h.md) |
 | C40 | C | 국면 전환 (추세/횡보 판별 후 전략 선택) | ALL | 4h | 2.47 | 2.47 | 200 | +17.8% | 16% | 0.5x | [보기](C0040_regime_ALL_4h.md) |
@@ -103,7 +104,6 @@
 | C728 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | XRPUSDT/LINKUSDT | 15m | 1.92 | 2.05 | 155 | +24.6% | 23% | 2x | [보기](C0728_pairs_XRPUSDT-LINKUSDT_15m.md) |
 | C729 | C | 미결제약정(OI) × 가격 | ALL | 30m | 2.05 | 1.84 | 230 | +8.2% | 6% | 0.5x | [보기](C0729_oi_trend_ALL_30m.md) |
 | C731 | C | Ornstein-Uhlenbeck 평균회귀 (z-score) | XRPUSDT | 15m | 1.88 | 1.85 | 53 | +20.0% | 21% | 1x | [보기](C0731_zscore_mr_XRPUSDT_15m.md) |
-| C732 | C | ADX/DMI 추세 | ETHUSDT | 15m | 1.73 | 1.88 | 66 | +12.0% | 21% | 4x | [보기](C0732_adx_dmi_ETHUSDT_15m.md) |
 | C736 | C | 변동성 수축 후 돌파 (볼린저 스퀴즈) | ZECUSDT | 1h | 1.79 | 2.08 | 54 | +70.7% | 31% | 1x | [보기](C0736_squeeze_ZECUSDT_1h.md) |
 | C738 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | BNBUSDT/ZECUSDT | 30m | 1.95 | 1.98 | 31 | +12.7% | 6% | 4.5x | [보기](C0738_pairs_BNBUSDT-ZECUSDT_30m.md) |
 | C739 | C | 테이커 주문흐름 불균형 | XRPUSDT | 4h | 1.52 | 1.78 | 85 | +31.6% | 27% | 1.5x | [보기](C0739_flow_XRPUSDT_4h.md) |
