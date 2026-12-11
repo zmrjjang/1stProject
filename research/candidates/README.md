@@ -109,3 +109,4 @@
 | C739 | C | 테이커 주문흐름 불균형 | XRPUSDT | 4h | 1.52 | 1.78 | 85 | +31.6% | 27% | 1.5x | [보기](C0739_flow_XRPUSDT_4h.md) |
 | C740 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | XRPUSDT/ETHUSDT | 15m | 1.83 | 2.13 | 80 | +26.9% | 20% | 2x | [보기](C0740_pairs_XRPUSDT-ETHUSDT_15m.md) |
 | C741 | C | 선형회귀 추세 유의성 | DOGEUSDT | 1h | 1.70 | 1.86 | 118 | +64.3% | 51% | 0.5x | [보기](C0741_linreg_DOGEUSDT_1h.md) |
+| C743 | C | ADX/DMI 추세 | SOLUSDT | 1h | 1.45 | 1.31 | 52 | +28.3% | 27% | 1.5x | [보기](C0743_adx_dmi_SOLUSDT_1h.md) |
