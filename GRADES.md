@@ -1,6 +1,6 @@
 # A·B 등급 전략 모음
 
-자동 탐색기가 갱신합니다 (마지막 갱신: 2026-12-12 15:09 UTC). 백테스트 기간: 학습 ~2024-01-01 / 검증 ~2025-07-01 / 홀드아웃(최근) 2025-07-01~. 모든 수치는 레버리지 1x, 비용 반영 기준.
+자동 탐색기가 갱신합니다 (마지막 갱신: 2026-12-13 10:01 UTC). 백테스트 기간: 학습 ~2024-01-01 / 검증 ~2025-07-01 / 홀드아웃(최근) 2025-07-01~. 모든 수치는 레버리지 1x, 비용 반영 기준.
 
 - **A등급**: 엄격한 과최적화 검정(Deflated Sharpe Ratio)까지 통과
 - **B등급**: 학습·검증·홀드아웃 샤프 모두 ≥ 1.5, 최대낙폭 ≤ 25%, 거래 ≥ 300회, 비용 2배 샤프 ≥ 1.0, 파라미터 근방 88% 이상 수익 (DSR 검정 없음)
@@ -90,6 +90,7 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
 |---|---|---|---|---|---|---|---|---|---|---|
 | C | C538 | 이동평균 교차 추세추종 | DOGEUSDT | 1h | 1.15 | 2.44 | 2.39 | +53.0% | 31% | [보기](research/candidates/C0538_ma_cross_DOGEUSDT_1h.md) |
 | B | C732 | ADX/DMI 추세 | ETHUSDT | 15m | 1.58 | 2.28 | 2.77 | +16.6% | 9% | [보기](research/candidates/C0732_adx_dmi_ETHUSDT_15m.md) |
+| C | C720 | 일목균형표 | ETHUSDT | 30m | 1.27 | 2.23 | 2.12 | +31.9% | 20% | [보기](research/candidates/C0720_ichimoku_ETHUSDT_30m.md) |
 | C | C456 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | DOGEUSDT | 4h | 1.48 | 2.19 | 2.05 | +60.8% | 25% | [보기](research/candidates/C0456_squeeze_DOGEUSDT_4h.md) |
 | C | C561 | 선형회귀 추세 유의성 | XRPUSDT | 30m | 1.11 | 2.35 | 2.04 | +65.4% | 51% | [보기](research/candidates/C0561_linreg_XRPUSDT_30m.md) |
 | C | C560 | 선형회귀 추세 유의성 | DOGEUSDT | 15m | 1.70 | 2.19 | 2.03 | +123.3% | 43% | [보기](research/candidates/C0560_linreg_DOGEUSDT_15m.md) |
@@ -108,7 +109,6 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
 | C | C716 | 펀딩비 쏠림 | ETHUSDT | 30m | 1.22 | 1.67 | 1.63 | +48.9% | 27% | [보기](research/candidates/C0716_funding_ETHUSDT_30m.md) |
 | C | C689 | 하방 변동성 확대 (레버리지 효과) | ETHUSDT | 1h | 1.09 | 1.61 | 1.64 | +25.1% | 23% | [보기](research/candidates/C0689_vol_down_ETHUSDT_1h.md) |
 | C | C715 | 슈퍼트렌드 | XRPUSDT | 1h | 1.41 | 1.58 | 2.18 | +44.3% | 20% | [보기](research/candidates/C0715_supertrend_XRPUSDT_1h.md) |
-| C | C720 | 일목균형표 | ETHUSDT | 30m | 1.01 | 1.64 | 1.57 | +24.7% | 20% | [보기](research/candidates/C0720_ichimoku_ETHUSDT_30m.md) |
 | C | C660 | 스토캐스틱 역추세 | DOGEUSDT | 30m | 1.61 | 2.06 | 1.57 | +53.3% | 33% | [보기](research/candidates/C0660_stoch_DOGEUSDT_30m.md) |
 | C | C721 | 파라볼릭 SAR | XRPUSDT | 4h | 1.58 | 1.87 | 1.55 | +40.4% | 25% | [보기](research/candidates/C0721_psar_XRPUSDT_4h.md) |
 | B | C545 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | SOLUSDT | 30m | 2.35 | 1.54 | 1.60 | +37.1% | 15% | [보기](research/candidates/C0545_squeeze_SOLUSDT_30m.md) |
