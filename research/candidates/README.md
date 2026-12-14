@@ -106,7 +106,7 @@
 | C731 | C | Ornstein-Uhlenbeck 평균회귀 (z-score) | XRPUSDT | 15m | 1.88 | 1.85 | 53 | +20.0% | 21% | 1x | [보기](C0731_zscore_mr_XRPUSDT_15m.md) |
 | C736 | C | 변동성 수축 후 돌파 (볼린저 스퀴즈) | ZECUSDT | 1h | 1.79 | 2.08 | 54 | +70.7% | 31% | 1x | [보기](C0736_squeeze_ZECUSDT_1h.md) |
 | C738 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | BNBUSDT/ZECUSDT | 30m | 1.95 | 1.98 | 31 | +12.7% | 6% | 4.5x | [보기](C0738_pairs_BNBUSDT-ZECUSDT_30m.md) |
-| C739 | C | 테이커 주문흐름 불균형 | XRPUSDT | 4h | 1.52 | 1.78 | 85 | +31.6% | 27% | 1.5x | [보기](C0739_flow_XRPUSDT_4h.md) |
 | C740 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | XRPUSDT/ETHUSDT | 15m | 1.83 | 2.13 | 80 | +26.9% | 20% | 2x | [보기](C0740_pairs_XRPUSDT-ETHUSDT_15m.md) |
 | C741 | C | 선형회귀 추세 유의성 | DOGEUSDT | 1h | 1.70 | 1.86 | 118 | +64.3% | 51% | 0.5x | [보기](C0741_linreg_DOGEUSDT_1h.md) |
 | C745 | C | 아룬 추세 | DOGEUSDT | 30m | 1.63 | 1.96 | 92 | +32.7% | 45% | 1.5x | [보기](C0745_aroon_DOGEUSDT_30m.md) |
+| C746 | C | 선형회귀 추세 유의성 | ETHUSDT | 30m | 1.60 | 2.06 | 78 | +29.1% | 17% | 2x | [보기](C0746_linreg_ETHUSDT_30m.md) |
