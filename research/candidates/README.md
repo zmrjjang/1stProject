@@ -79,7 +79,6 @@
 | C645 | C | 롱/숏 비율 포지셔닝 | SOLUSDT | 30m | 1.65 | 1.76 | 79 | +40.4% | 28% | 1.5x | [보기](C0645_positioning_SOLUSDT_30m.md) |
 | C651 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | XRPUSDT/BNBUSDT | 15m | 2.06 | 1.66 | 108 | +24.4% | 16% | 2.5x | [보기](C0651_pairs_XRPUSDT-BNBUSDT_15m.md) |
 | C660 | C | 스토캐스틱 역추세 | DOGEUSDT | 30m | 2.06 | 1.57 | 132 | +53.3% | 33% | 1x | [보기](C0660_stoch_DOGEUSDT_30m.md) |
-| C667 | C | OBV 거래량 모멘텀 | ETHUSDT | 5m | 1.72 | 1.66 | 67 | +46.2% | 21% | 1x | [보기](C0667_obv_ETHUSDT_5m.md) |
 | C678 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | DOGEUSDT/ETHUSDT | 15m | 2.30 | 2.12 | 98 | +48.4% | 24% | 1x | [보기](C0678_pairs_DOGEUSDT-ETHUSDT_15m.md) |
 | C679 | C | 돈치안 채널 돌파 (터틀) | XRPUSDT | 30m | 2.06 | 2.03 | 58 | +46.3% | 30% | 1x | [보기](C0679_donchian_XRPUSDT_30m.md) |
 | C684 | C | 롤링 VWAP 이격 | DOGEUSDT | 4h | 2.01 | 2.32 | 76 | +60.2% | 48% | 1x | [보기](C0684_vwap_dev_DOGEUSDT_4h.md) |
@@ -96,7 +95,6 @@
 | C717 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | XRPUSDT/ZECUSDT | 1h | 1.79 | 1.68 | 86 | +35.0% | 24% | 1.5x | [보기](C0717_pairs_XRPUSDT-ZECUSDT_1h.md) |
 | C719 | C | OBV 거래량 모멘텀 | ZECUSDT | 30m | 1.72 | 1.76 | 154 | +52.2% | 46% | 1x | [보기](C0719_obv_ZECUSDT_30m.md) |
 | C720 | C | 일목균형표 | ETHUSDT | 30m | 2.23 | 2.12 | 79 | +31.9% | 20% | 2x | [보기](C0720_ichimoku_ETHUSDT_30m.md) |
-| C721 | C | 파라볼릭 SAR | XRPUSDT | 4h | 1.87 | 1.55 | 87 | +40.4% | 25% | 1.5x | [보기](C0721_psar_XRPUSDT_4h.md) |
 | C722 | C | 캔들 패턴 | ALL | 4h | 1.66 | 1.89 | 231 | +19.1% | 17% | 1x | [보기](C0722_candle_ALL_4h.md) |
 | C726 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | TRXUSDT/LINKUSDT | 30m | 1.74 | 2.00 | 67 | +16.6% | 19% | 2.5x | [보기](C0726_pairs_TRXUSDT-LINKUSDT_30m.md) |
 | C727 | C | Ornstein-Uhlenbeck 평균회귀 (z-score) | ZECUSDT | 15m | 1.75 | 2.33 | 121 | +37.0% | 22% | 1.5x | [보기](C0727_zscore_mr_ZECUSDT_15m.md) |
@@ -110,3 +108,5 @@
 | C745 | C | 아룬 추세 | DOGEUSDT | 30m | 1.63 | 1.96 | 92 | +32.7% | 45% | 1.5x | [보기](C0745_aroon_DOGEUSDT_30m.md) |
 | C746 | C | 선형회귀 추세 유의성 | ETHUSDT | 30m | 1.60 | 2.06 | 78 | +29.1% | 17% | 2x | [보기](C0746_linreg_ETHUSDT_30m.md) |
 | C747 | C | 일목균형표 | ALL | 4h | 1.90 | 1.95 | 164 | +22.4% | 21% | 1x | [보기](C0747_ichimoku_ALL_4h.md) |
+| C748 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | ETHUSDT/TRXUSDT | 30m | 1.86 | 1.80 | 132 | +40.7% | 30% | 1.5x | [보기](C0748_pairs_ETHUSDT-TRXUSDT_30m.md) |
+| C749 | C | 슈퍼트렌드 | DOGEUSDT | 1h | 1.59 | 1.63 | 61 | +53.5% | 36% | 1x | [보기](C0749_supertrend_DOGEUSDT_1h.md) |
