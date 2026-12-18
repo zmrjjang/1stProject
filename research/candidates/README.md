@@ -95,7 +95,6 @@
 | C717 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | XRPUSDT/ZECUSDT | 1h | 1.79 | 1.68 | 86 | +35.0% | 24% | 1.5x | [보기](C0717_pairs_XRPUSDT-ZECUSDT_1h.md) |
 | C719 | C | OBV 거래량 모멘텀 | ZECUSDT | 30m | 1.72 | 1.76 | 154 | +52.2% | 46% | 1x | [보기](C0719_obv_ZECUSDT_30m.md) |
 | C720 | C | 일목균형표 | ETHUSDT | 30m | 2.23 | 2.12 | 79 | +31.9% | 20% | 2x | [보기](C0720_ichimoku_ETHUSDT_30m.md) |
-| C722 | C | 캔들 패턴 | ALL | 4h | 1.66 | 1.89 | 231 | +19.1% | 17% | 1x | [보기](C0722_candle_ALL_4h.md) |
 | C726 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | TRXUSDT/LINKUSDT | 30m | 1.74 | 2.00 | 67 | +16.6% | 19% | 2.5x | [보기](C0726_pairs_TRXUSDT-LINKUSDT_30m.md) |
 | C727 | C | Ornstein-Uhlenbeck 평균회귀 (z-score) | ZECUSDT | 15m | 1.75 | 2.33 | 121 | +37.0% | 22% | 1.5x | [보기](C0727_zscore_mr_ZECUSDT_15m.md) |
 | C728 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | XRPUSDT/LINKUSDT | 15m | 1.92 | 2.05 | 155 | +24.6% | 23% | 2x | [보기](C0728_pairs_XRPUSDT-LINKUSDT_15m.md) |
@@ -110,3 +109,4 @@
 | C747 | C | 일목균형표 | ALL | 4h | 1.90 | 1.95 | 164 | +22.4% | 21% | 1x | [보기](C0747_ichimoku_ALL_4h.md) |
 | C748 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | ETHUSDT/TRXUSDT | 30m | 1.86 | 1.80 | 132 | +40.7% | 30% | 1.5x | [보기](C0748_pairs_ETHUSDT-TRXUSDT_30m.md) |
 | C749 | C | 슈퍼트렌드 | DOGEUSDT | 1h | 1.59 | 1.63 | 61 | +53.5% | 36% | 1x | [보기](C0749_supertrend_DOGEUSDT_1h.md) |
+| C750 | C | 하락추세 반등 매도 (상승추세 눌림 매수) | LINKUSDT | 15m | 2.33 | 1.83 | 66 | +23.3% | 23% | 2.5x | [보기](C0750_rally_fade_LINKUSDT_15m.md) |
