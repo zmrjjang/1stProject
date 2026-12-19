@@ -1,6 +1,6 @@
 # A·B 등급 전략 모음
 
-자동 탐색기가 갱신합니다 (마지막 갱신: 2026-12-19 03:32 UTC). 백테스트 기간: 학습 ~2024-01-01 / 검증 ~2025-07-01 / 홀드아웃(최근) 2025-07-01~. 모든 수치는 레버리지 1x, 비용 반영 기준.
+자동 탐색기가 갱신합니다 (마지막 갱신: 2026-12-19 10:47 UTC). 백테스트 기간: 학습 ~2024-01-01 / 검증 ~2025-07-01 / 홀드아웃(최근) 2025-07-01~. 모든 수치는 레버리지 1x, 비용 반영 기준.
 
 - **A등급**: 엄격한 과최적화 검정(Deflated Sharpe Ratio)까지 통과
 - **B등급**: 학습·검증·홀드아웃 샤프 모두 ≥ 1.5, 최대낙폭 ≤ 25%, 거래 ≥ 300회, 비용 2배 샤프 ≥ 1.0, 파라미터 근방 88% 이상 수익 (DSR 검정 없음)
@@ -108,11 +108,11 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
 | B | C531 | 파라볼릭 SAR | DOGEUSDT | 4h | 1.69 | 1.64 | 1.63 | +46.7% | 19% | [보기](research/candidates/C0531_psar_DOGEUSDT_4h.md) |
 | C | C716 | 펀딩비 쏠림 | ETHUSDT | 30m | 1.22 | 1.67 | 1.63 | +48.9% | 27% | [보기](research/candidates/C0716_funding_ETHUSDT_30m.md) |
 | C | C745 | 아룬 추세 | DOGEUSDT | 30m | 1.18 | 1.63 | 1.96 | +32.7% | 45% | [보기](research/candidates/C0745_aroon_DOGEUSDT_30m.md) |
+| C | C751 | OBV 거래량 모멘텀 | ALL | 30m | 1.01 | 1.96 | 1.62 | +7.1% | 4% | [보기](research/candidates/C0751_obv_ALL_30m.md) |
 | C | C689 | 하방 변동성 확대 (레버리지 효과) | ETHUSDT | 1h | 1.09 | 1.61 | 1.64 | +25.1% | 23% | [보기](research/candidates/C0689_vol_down_ETHUSDT_1h.md) |
 | C | C746 | 선형회귀 추세 유의성 | ETHUSDT | 30m | 1.51 | 1.60 | 2.06 | +29.1% | 17% | [보기](research/candidates/C0746_linreg_ETHUSDT_30m.md) |
 | C | C749 | 슈퍼트렌드 | DOGEUSDT | 1h | 1.46 | 1.59 | 1.63 | +53.5% | 36% | [보기](research/candidates/C0749_supertrend_DOGEUSDT_1h.md) |
 | C | C715 | 슈퍼트렌드 | XRPUSDT | 1h | 1.41 | 1.58 | 2.18 | +44.3% | 20% | [보기](research/candidates/C0715_supertrend_XRPUSDT_1h.md) |
-| C | C660 | 스토캐스틱 역추세 | DOGEUSDT | 30m | 1.61 | 2.06 | 1.57 | +53.3% | 33% | [보기](research/candidates/C0660_stoch_DOGEUSDT_30m.md) |
 | B | C545 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | SOLUSDT | 30m | 2.35 | 1.54 | 1.60 | +37.1% | 15% | [보기](research/candidates/C0545_squeeze_SOLUSDT_30m.md) |
 
 ## 전략별 상세
