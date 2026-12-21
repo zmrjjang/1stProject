@@ -67,7 +67,6 @@
 | C588 | C | 하이킨아시 연속봉 | DOGEUSDT | 4h | 1.89 | 1.94 | 135 | +58.4% | 33% | 1x | [보기](C0588_heikin_DOGEUSDT_4h.md) |
 | C597 | C | 아룬 추세 | ALL | 1h | 2.09 | 2.49 | 186 | +22.9% | 24% | 1x | [보기](C0597_aroon_ALL_1h.md) |
 | C601 | C | 롱/숏 비율 포지셔닝 | ALL | 4h | 2.40 | 2.22 | 352 | +29.7% | 14% | 1x | [보기](C0601_positioning_ALL_4h.md) |
-| C602 | C | 하락추세 반등 매도 (상승추세 눌림 매수) | ZECUSDT | 15m | 2.98 | 1.66 | 69 | +27.7% | 15% | 1x | [보기](C0602_rally_fade_ZECUSDT_15m.md) |
 | C605 | C | MACD | DOGEUSDT | 4h | 1.84 | 2.36 | 74 | +74.3% | 36% | 1x | [보기](C0605_macd_DOGEUSDT_4h.md) |
 | C606 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | BTCUSDT/BNBUSDT | 4h | 1.77 | 1.70 | 54 | +39.0% | 44% | 1x | [보기](C0606_pairs_BTCUSDT-BNBUSDT_4h.md) |
 | C608 | C | 켈트너 채널 | ALL | 15m | 1.89 | 1.93 | 292 | +14.5% | 8% | 1x | [보기](C0608_keltner_ALL_15m.md) |
@@ -110,3 +109,4 @@
 | C752 | C | 일목균형표 | DOGEUSDT | 4h | 1.89 | 1.84 | 63 | +36.7% | 25% | 1.5x | [보기](C0752_ichimoku_DOGEUSDT_4h.md) |
 | C753 | C | 국면 전환 (추세/횡보 판별 후 전략 선택) | DOGEUSDT | 4h | 1.61 | 1.95 | 102 | +57.2% | 40% | 0.5x | [보기](C0753_regime_DOGEUSDT_4h.md) |
 | C754 | C | 시계열 모멘텀 (변동성 정규화) | DOGEUSDT | 4h | 1.76 | 2.12 | 153 | +80.9% | 41% | 0.5x | [보기](C0754_tsmom_DOGEUSDT_4h.md) |
+| C755 | C | OBV 거래량 모멘텀 | BNBUSDT | 30m | 1.68 | 1.70 | 62 | +30.5% | 38% | 1x | [보기](C0755_obv_BNBUSDT_30m.md) |
