@@ -1,6 +1,6 @@
 # A·B 등급 전략 모음
 
-자동 탐색기가 갱신합니다 (마지막 갱신: 2026-12-20 17:54 UTC). 백테스트 기간: 학습 ~2024-01-01 / 검증 ~2025-07-01 / 홀드아웃(최근) 2025-07-01~. 모든 수치는 레버리지 1x, 비용 반영 기준.
+자동 탐색기가 갱신합니다 (마지막 갱신: 2026-12-21 03:09 UTC). 백테스트 기간: 학습 ~2024-01-01 / 검증 ~2025-07-01 / 홀드아웃(최근) 2025-07-01~. 모든 수치는 레버리지 1x, 비용 반영 기준.
 
 - **A등급**: 엄격한 과최적화 검정(Deflated Sharpe Ratio)까지 통과
 - **B등급**: 학습·검증·홀드아웃 샤프 모두 ≥ 1.5, 최대낙폭 ≤ 25%, 거래 ≥ 300회, 비용 2배 샤프 ≥ 1.0, 파라미터 근방 88% 이상 수익 (DSR 검정 없음)
@@ -100,6 +100,7 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
 | C | C605 | MACD | DOGEUSDT | 4h | 1.89 | 1.84 | 2.36 | +74.3% | 36% | [보기](research/candidates/C0605_macd_DOGEUSDT_4h.md) |
 | C | C752 | 일목균형표 | DOGEUSDT | 4h | 1.14 | 1.89 | 1.84 | +36.7% | 25% | [보기](research/candidates/C0752_ichimoku_DOGEUSDT_4h.md) |
 | B | C704 | 일목균형표 | XRPUSDT | 4h | 1.63 | 1.85 | 1.80 | +44.8% | 22% | [보기](research/candidates/C0704_ichimoku_XRPUSDT_4h.md) |
+| C | C754 | 시계열 모멘텀 (변동성 정규화) | DOGEUSDT | 4h | 1.26 | 1.76 | 2.12 | +80.9% | 41% | [보기](research/candidates/C0754_tsmom_DOGEUSDT_4h.md) |
 | B | C522 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | ALL | 4h | 1.73 | 1.76 | 2.12 | +11.5% | 8% | [보기](research/candidates/C0522_squeeze_ALL_4h.md) |
 | C | C701 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | ZECUSDT | 1h | 1.04 | 1.83 | 1.75 | +59.6% | 30% | [보기](research/candidates/C0701_squeeze_ZECUSDT_1h.md) |
 | B | C584 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | XRPUSDT | 30m | 1.56 | 1.77 | 1.72 | +24.5% | 15% | [보기](research/candidates/C0584_squeeze_XRPUSDT_30m.md) |
@@ -112,7 +113,6 @@ python run_strategy.py paper --pick C1,C20 --loop                  # 원하는 �
 | C | C751 | OBV 거래량 모멘텀 | ALL | 30m | 1.01 | 1.96 | 1.62 | +7.1% | 4% | [보기](research/candidates/C0751_obv_ALL_30m.md) |
 | C | C753 | 국면 전환 (추세/횡보 판별 후 전략 선택) | DOGEUSDT | 4h | 1.11 | 1.61 | 1.95 | +57.2% | 40% | [보기](research/candidates/C0753_regime_DOGEUSDT_4h.md) |
 | C | C689 | 하방 변동성 확대 (레버리지 효과) | ETHUSDT | 1h | 1.09 | 1.61 | 1.64 | +25.1% | 23% | [보기](research/candidates/C0689_vol_down_ETHUSDT_1h.md) |
-| C | C746 | 선형회귀 추세 유의성 | ETHUSDT | 30m | 1.51 | 1.60 | 2.06 | +29.1% | 17% | [보기](research/candidates/C0746_linreg_ETHUSDT_30m.md) |
 | B | C545 | 변동성 수축 후 돌파 (볼린저 스퀴즈) | SOLUSDT | 30m | 2.35 | 1.54 | 1.60 | +37.1% | 15% | [보기](research/candidates/C0545_squeeze_SOLUSDT_30m.md) |
 
 ## 전략별 상세

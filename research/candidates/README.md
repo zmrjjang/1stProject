@@ -103,10 +103,10 @@
 | C740 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | XRPUSDT/ETHUSDT | 15m | 1.83 | 2.13 | 80 | +26.9% | 20% | 2x | [보기](C0740_pairs_XRPUSDT-ETHUSDT_15m.md) |
 | C741 | C | 선형회귀 추세 유의성 | DOGEUSDT | 1h | 1.70 | 1.86 | 118 | +64.3% | 51% | 0.5x | [보기](C0741_linreg_DOGEUSDT_1h.md) |
 | C745 | C | 아룬 추세 | DOGEUSDT | 30m | 1.63 | 1.96 | 92 | +32.7% | 45% | 1.5x | [보기](C0745_aroon_DOGEUSDT_30m.md) |
-| C746 | C | 선형회귀 추세 유의성 | ETHUSDT | 30m | 1.60 | 2.06 | 78 | +29.1% | 17% | 2x | [보기](C0746_linreg_ETHUSDT_30m.md) |
 | C747 | C | 일목균형표 | ALL | 4h | 1.90 | 1.95 | 164 | +22.4% | 21% | 1x | [보기](C0747_ichimoku_ALL_4h.md) |
 | C748 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | ETHUSDT/TRXUSDT | 30m | 1.86 | 1.80 | 132 | +40.7% | 30% | 1.5x | [보기](C0748_pairs_ETHUSDT-TRXUSDT_30m.md) |
 | C750 | C | 하락추세 반등 매도 (상승추세 눌림 매수) | LINKUSDT | 15m | 2.33 | 1.83 | 66 | +23.3% | 23% | 2.5x | [보기](C0750_rally_fade_LINKUSDT_15m.md) |
 | C751 | C | OBV 거래량 모멘텀 | ALL | 30m | 1.96 | 1.62 | 196 | +7.1% | 4% | 3x | [보기](C0751_obv_ALL_30m.md) |
 | C752 | C | 일목균형표 | DOGEUSDT | 4h | 1.89 | 1.84 | 63 | +36.7% | 25% | 1.5x | [보기](C0752_ichimoku_DOGEUSDT_4h.md) |
 | C753 | C | 국면 전환 (추세/횡보 판별 후 전략 선택) | DOGEUSDT | 4h | 1.61 | 1.95 | 102 | +57.2% | 40% | 0.5x | [보기](C0753_regime_DOGEUSDT_4h.md) |
+| C754 | C | 시계열 모멘텀 (변동성 정규화) | DOGEUSDT | 4h | 1.76 | 2.12 | 153 | +80.9% | 41% | 0.5x | [보기](C0754_tsmom_DOGEUSDT_4h.md) |
