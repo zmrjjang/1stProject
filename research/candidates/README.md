@@ -83,7 +83,6 @@
 | C684 | C | 롤링 VWAP 이격 | DOGEUSDT | 4h | 2.01 | 2.32 | 76 | +60.2% | 48% | 1x | [보기](C0684_vwap_dev_DOGEUSDT_4h.md) |
 | C687 | C | 하이킨아시 연속봉 | ALL | 4h | 1.72 | 2.10 | 215 | +16.5% | 15% | 1x | [보기](C0687_heikin_ALL_4h.md) |
 | C688 | C | 아룬 추세 | XRPUSDT | 1h | 1.65 | 1.79 | 180 | +54.2% | 39% | 1x | [보기](C0688_aroon_XRPUSDT_1h.md) |
-| C689 | C | 하방 변동성 확대 (레버리지 효과) | ETHUSDT | 1h | 1.61 | 1.64 | 72 | +25.1% | 23% | 2x | [보기](C0689_vol_down_ETHUSDT_1h.md) |
 | C693 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | ZECUSDT/SOLUSDT | 15m | 1.72 | 2.15 | 103 | +35.8% | 27% | 1.5x | [보기](C0693_pairs_ZECUSDT-SOLUSDT_15m.md) |
 | C696 | C | 하방 변동성 확대 (레버리지 효과) | ZECUSDT | 1h | 2.10 | 2.75 | 57 | +90.3% | 46% | 0.5x | [보기](C0696_vol_down_ZECUSDT_1h.md) |
 | C700 | C | 하이킨아시 연속봉 | XRPUSDT | 4h | 1.67 | 1.69 | 108 | +63.7% | 32% | 1x | [보기](C0700_heikin_XRPUSDT_4h.md) |
@@ -111,3 +110,4 @@
 | C753 | C | 국면 전환 (추세/횡보 판별 후 전략 선택) | DOGEUSDT | 4h | 1.61 | 1.95 | 102 | +57.2% | 40% | 0.5x | [보기](C0753_regime_DOGEUSDT_4h.md) |
 | C754 | C | 시계열 모멘텀 (변동성 정규화) | DOGEUSDT | 4h | 1.76 | 2.12 | 153 | +80.9% | 41% | 0.5x | [보기](C0754_tsmom_DOGEUSDT_4h.md) |
 | C755 | C | OBV 거래량 모멘텀 | BNBUSDT | 30m | 1.68 | 1.70 | 62 | +30.5% | 38% | 1x | [보기](C0755_obv_BNBUSDT_30m.md) |
+| C757 | C | 파라볼릭 SAR | XRPUSDT | 4h | 1.95 | 1.64 | 102 | +40.4% | 23% | 1x | [보기](C0757_psar_XRPUSDT_4h.md) |
