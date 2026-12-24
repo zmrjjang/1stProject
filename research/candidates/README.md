@@ -18,7 +18,7 @@
 | C528 | B | Ornstein-Uhlenbeck 평균회귀 (z-score) | ALL | 1h | 2.31 | 1.82 | 157 | +9.5% | 4% | 1.5x | [보기](C0528_zscore_mr_ALL_1h.md) |
 | C529 | B | 페어 트레이딩 (공적분 스프레드 평균회귀) | DOGEUSDT/BTCUSDT | 1h | 1.75 | 1.82 | 99 | +42.3% | 16% | 1.5x | [보기](C0529_pairs_DOGEUSDT-BTCUSDT_1h.md) |
 | C531 | B | 파라볼릭 SAR | DOGEUSDT | 4h | 1.64 | 1.63 | 73 | +46.7% | 19% | 1.5x | [보기](C0531_psar_DOGEUSDT_4h.md) |
-| C545 | B | 변동성 수축 후 돌파 (볼린저 스퀴즈) | SOLUSDT | 30m | 1.54 | 1.60 | 76 | +37.1% | 15% | 2x | [보기](C0545_squeeze_SOLUSDT_30m.md) |
+| C545 | B | 변동성 수축 후 돌파 (볼린저 스퀴즈) | SOLUSDT | 30m | 1.95 | 1.73 | 76 | +40.8% | 12% | 2.5x | [보기](C0545_squeeze_SOLUSDT_30m.md) |
 | C547 | B | 아룬 추세 | ALL | 4h | 1.71 | 2.04 | 236 | +41.6% | 15% | 0.5x | [보기](C0547_aroon_ALL_4h.md) |
 | C548 | B | MACD | ALL | 1d | 1.65 | 1.95 | 210 | +38.3% | 23% | 0.5x | [보기](C0548_macd_ALL_1d.md) |
 | C551 | B | 켈트너 채널 | SOLUSDT | 5m | 1.84 | 2.13 | 69 | +34.3% | 13% | 2x | [보기](C0551_keltner_SOLUSDT_5m.md) |
