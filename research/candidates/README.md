@@ -41,6 +41,7 @@
 | C724 | B | 하락추세 반등 매도 (상승추세 눌림 매수) | ALL | 4h | 1.85 | 1.84 | 166 | +30.1% | 11% | 1x | [보기](C0724_rally_fade_ALL_4h.md) |
 | C732 | B | ADX/DMI 추세 | ETHUSDT | 15m | 2.28 | 2.77 | 51 | +16.6% | 9% | 3.5x | [보기](C0732_adx_dmi_ETHUSDT_15m.md) |
 | C756 | B | Ornstein-Uhlenbeck 평균회귀 (z-score) | SOLUSDT | 5m | 1.67 | 1.64 | 56 | +25.9% | 24% | 2x | [보기](C0756_zscore_mr_SOLUSDT_5m.md) |
+| C758 | B | 페어 트레이딩 (공적분 스프레드 평균회귀) | LINKUSDT/BTCUSDT | 15m | 1.59 | 1.53 | 55 | +30.9% | 11% | 2x | [보기](C0758_pairs_LINKUSDT-BTCUSDT_15m.md) |
 | C27 | C | 테이커 주문흐름 불균형 | ALL | 4h | 1.99 | 1.96 | 365 | +30.1% | 34% | 0.5x | [보기](C0027_flow_ALL_4h.md) |
 | C28 | C | OBV 거래량 모멘텀 | ALL | 4h | 2.28 | 2.85 | 248 | +16.2% | 23% | 1.5x | [보기](C0028_obv_ALL_4h.md) |
 | C40 | C | 국면 전환 (추세/횡보 판별 후 전략 선택) | ALL | 4h | 2.47 | 2.47 | 200 | +17.8% | 16% | 0.5x | [보기](C0040_regime_ALL_4h.md) |
