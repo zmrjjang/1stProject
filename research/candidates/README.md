@@ -42,6 +42,7 @@
 | C732 | B | ADX/DMI 추세 | ETHUSDT | 15m | 2.28 | 2.77 | 51 | +16.6% | 9% | 3.5x | [보기](C0732_adx_dmi_ETHUSDT_15m.md) |
 | C756 | B | Ornstein-Uhlenbeck 평균회귀 (z-score) | SOLUSDT | 5m | 1.67 | 1.64 | 56 | +25.9% | 24% | 2x | [보기](C0756_zscore_mr_SOLUSDT_5m.md) |
 | C758 | B | 페어 트레이딩 (공적분 스프레드 평균회귀) | LINKUSDT/BTCUSDT | 15m | 1.59 | 1.53 | 55 | +30.9% | 11% | 2x | [보기](C0758_pairs_LINKUSDT-BTCUSDT_15m.md) |
+| C761 | B | 켈트너 채널 | BNBUSDT | 15m | 1.90 | 1.69 | 69 | +35.4% | 24% | 1.5x | [보기](C0761_keltner_BNBUSDT_15m.md) |
 | C27 | C | 테이커 주문흐름 불균형 | ALL | 4h | 1.99 | 1.96 | 365 | +30.1% | 34% | 0.5x | [보기](C0027_flow_ALL_4h.md) |
 | C28 | C | OBV 거래량 모멘텀 | ALL | 4h | 2.28 | 2.85 | 248 | +16.2% | 23% | 1.5x | [보기](C0028_obv_ALL_4h.md) |
 | C40 | C | 국면 전환 (추세/횡보 판별 후 전략 선택) | ALL | 4h | 2.47 | 2.47 | 200 | +17.8% | 16% | 0.5x | [보기](C0040_regime_ALL_4h.md) |
@@ -94,7 +95,7 @@
 | C719 | C | OBV 거래량 모멘텀 | ZECUSDT | 30m | 1.72 | 1.76 | 154 | +52.2% | 46% | 1x | [보기](C0719_obv_ZECUSDT_30m.md) |
 | C720 | C | 일목균형표 | ETHUSDT | 30m | 2.23 | 2.12 | 79 | +31.9% | 20% | 2x | [보기](C0720_ichimoku_ETHUSDT_30m.md) |
 | C726 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | TRXUSDT/LINKUSDT | 30m | 1.74 | 2.00 | 67 | +16.6% | 19% | 2.5x | [보기](C0726_pairs_TRXUSDT-LINKUSDT_30m.md) |
-| C727 | C | Ornstein-Uhlenbeck 평균회귀 (z-score) | ZECUSDT | 15m | 1.75 | 2.33 | 121 | +37.0% | 22% | 1.5x | [보기](C0727_zscore_mr_ZECUSDT_15m.md) |
+| C727 | C | Ornstein-Uhlenbeck 평균회귀 (z-score) | ZECUSDT | 5m | 2.46 | 2.46 | 103 | +31.2% | 20% | 1x | [보기](C0727_zscore_mr_ZECUSDT_5m.md) |
 | C728 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | XRPUSDT/LINKUSDT | 15m | 1.92 | 2.05 | 155 | +24.6% | 23% | 2x | [보기](C0728_pairs_XRPUSDT-LINKUSDT_15m.md) |
 | C729 | C | 미결제약정(OI) × 가격 | ALL | 30m | 2.05 | 1.84 | 230 | +8.2% | 6% | 0.5x | [보기](C0729_oi_trend_ALL_30m.md) |
 | C731 | C | Ornstein-Uhlenbeck 평균회귀 (z-score) | XRPUSDT | 15m | 1.88 | 1.85 | 53 | +20.0% | 21% | 1x | [보기](C0731_zscore_mr_XRPUSDT_15m.md) |
