@@ -30,7 +30,7 @@
 | C584 | B | 변동성 수축 후 돌파 (볼린저 스퀴즈) | XRPUSDT | 30m | 1.77 | 1.72 | 52 | +24.5% | 15% | 2.5x | [보기](C0584_squeeze_XRPUSDT_30m.md) |
 | C600 | B | 하이킨아시 연속봉 | ALL | 1d | 1.90 | 2.37 | 185 | +50.0% | 18% | 0.5x | [보기](C0600_heikin_ALL_1d.md) |
 | C607 | B | 켈트너 채널 | ETHUSDT | 30m | 1.84 | 1.65 | 104 | +33.3% | 13% | 2x | [보기](C0607_keltner_ETHUSDT_30m.md) |
-| C619 | B | 하락추세 반등 매도 (상승추세 눌림 매수) | SOLUSDT | 30m | 1.62 | 1.75 | 73 | +32.9% | 17% | 2x | [보기](C0619_rally_fade_SOLUSDT_30m.md) |
+| C619 | B | 하락추세 반등 매도 (상승추세 눌림 매수) | SOLUSDT | 1h | 2.84 | 1.94 | 67 | +71.5% | 24% | 1x | [보기](C0619_rally_fade_SOLUSDT_1h.md) |
 | C630 | B | Ornstein-Uhlenbeck 평균회귀 (z-score) | DOGEUSDT | 5m | 2.11 | 1.64 | 70 | +40.8% | 18% | 1x | [보기](C0630_zscore_mr_DOGEUSDT_5m.md) |
 | C659 | B | OBV 거래량 모멘텀 | XRPUSDT | 15m | 2.92 | 2.31 | 70 | +39.8% | 15% | 1.5x | [보기](C0659_obv_XRPUSDT_15m.md) |
 | C670 | B | 켈트너 채널 | XRPUSDT | 15m | 1.91 | 1.85 | 56 | +25.1% | 8% | 3.5x | [보기](C0670_keltner_XRPUSDT_15m.md) |
