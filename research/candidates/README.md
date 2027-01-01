@@ -79,7 +79,6 @@
 | C636 | C | Ornstein-Uhlenbeck 평균회귀 (z-score) | ALL | 1h | 2.54 | 1.84 | 168 | +8.8% | 5% | 1.5x | [보기](C0636_zscore_mr_ALL_1h.md) |
 | C639 | C | RSI 과매도/과매수 역추세 | ZECUSDT | 15m | 2.03 | 2.50 | 70 | +20.1% | 16% | 1x | [보기](C0639_rsi_mr_ZECUSDT_15m.md) |
 | C645 | C | 롱/숏 비율 포지셔닝 | SOLUSDT | 30m | 1.65 | 1.76 | 79 | +40.4% | 28% | 1.5x | [보기](C0645_positioning_SOLUSDT_30m.md) |
-| C651 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | XRPUSDT/BNBUSDT | 15m | 2.06 | 1.66 | 108 | +24.4% | 16% | 2.5x | [보기](C0651_pairs_XRPUSDT-BNBUSDT_15m.md) |
 | C678 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | DOGEUSDT/ETHUSDT | 15m | 2.30 | 2.12 | 98 | +48.4% | 24% | 1x | [보기](C0678_pairs_DOGEUSDT-ETHUSDT_15m.md) |
 | C679 | C | 돈치안 채널 돌파 (터틀) | XRPUSDT | 30m | 2.06 | 2.03 | 58 | +46.3% | 30% | 1x | [보기](C0679_donchian_XRPUSDT_30m.md) |
 | C684 | C | 롤링 VWAP 이격 | DOGEUSDT | 4h | 2.01 | 2.32 | 76 | +60.2% | 48% | 1x | [보기](C0684_vwap_dev_DOGEUSDT_4h.md) |
@@ -113,3 +112,4 @@
 | C757 | C | 파라볼릭 SAR | XRPUSDT | 4h | 1.95 | 1.64 | 102 | +40.4% | 23% | 1x | [보기](C0757_psar_XRPUSDT_4h.md) |
 | C759 | C | 이동평균 교차 추세추종 | ALL | 1h | 1.70 | 1.86 | 212 | +7.9% | 6% | 1.5x | [보기](C0759_ma_cross_ALL_1h.md) |
 | C760 | C | 펀딩비 쏠림 | XRPUSDT | 30m | 1.92 | 1.90 | 69 | +53.5% | 41% | 1x | [보기](C0760_funding_XRPUSDT_30m.md) |
+| C762 | C | 페어 트레이딩 (공적분 스프레드 평균회귀) | XRPUSDT/SOLUSDT | 15m | 1.81 | 1.72 | 129 | +20.9% | 16% | 2x | [보기](C0762_pairs_XRPUSDT-SOLUSDT_15m.md) |
